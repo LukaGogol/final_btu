@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaWork — შენი ბიზნესის გუნდი</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header" id="top">
+    <nav class="nav">
+      <a href="#top" class="logo">Nova<span>Work</span></a>
+
+      <button class="burger" id="burger" aria-label="მენიუ">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#services">სერვისები</a></li>
+        <li><a href="#team">გუნდი</a></li>
+        <li><a href="#contact">კონტაქტი</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <h1>იპოვე გუნდი, რომელიც შენს ბიზნესს გაზრდის</h1>
+      <p>NovaWork აკავშირებს მცირე ბიზნესებს გამოცდილ კონსულტანტებთან — მარკეტინგი, დიზაინი, ფინანსები ერთ ადგილას.</p>
+      <a href="#team" class="btn">გაიცანი გუნდი</a>
+    </div>
+  </section>
+
+  <section class="services" id="services">
+    <h2>რას ვთავაზობთ</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>მარკეტინგი</h3>
+        <p>სტრატეგია და კამპანიები, რომლებიც რეალურ კლიენტებს მოგიყვანს.</p>
+      </article>
+      <article class="card">
+        <h3>დიზაინი</h3>
+        <p>ბრენდი და ვებ-გვერდი, რომელიც შენს ბიზნესს პროფესიონალურად წარმოაჩენს.</p>
+      </article>
+      <article class="card">
+        <h3>ფინანსები</h3>
+        <p>ბიუჯეტი და აღრიცხვა, რომ ფული კონტროლის ქვეშ გქონდეს.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="team" id="team">
+    <h2>ჩვენი კონსულტანტები</h2>
+    <p class="team-sub">გუნდის წევრები რეალურ დროში სერვერიდან იტვირთება.</p>
+
+    <div class="team-grid" id="teamGrid">
+      <p class="loading" id="loadingMsg">იტვირთება გუნდი...</p>
+    </div>
+
+    <button class="btn ghost" id="reloadBtn">სხვა კონსულტანტების ჩვენება</button>
+  </section>
+
+  <footer class="footer" id="contact">
+    <p>NovaWork © 2026</p>
+    <p>კონტაქტი: hello@novawork.ge</p>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="ზემოთ">↑</button>
+
+  <div class="cookie" id="cookieBox">
+    <p>ეს საიტი იყენებს ქუქებს უკეთესი გამოცდილებისთვის.</p>
+    <button id="cookieAccept">თანხმობა</button>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
